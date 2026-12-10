@@ -1,0 +1,16 @@
+node_modules/
+coverage/
+
+.env
+
+certs/*
+!certs/.gitkeep
+
+
+movimentacoes.csv
+
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
